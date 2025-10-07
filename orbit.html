@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moon Orbiting Earth</title>
+    <style>
+        body{
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 650px;
+            background-image: url('https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c3BhY2UlMjBiYWNrZ3JvdW5kfGVufDB8fDB8fHww');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+        .planet{
+            position: relative;
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+        }
+        .orbit{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            border-radius: 50%;
+            width: 300px;
+            height: 300px;
+            margin: -150px 0 0 -150px;
+            animation: orbitanimation 10s linear infinite;
+        }
+        .moon{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            margin: -15px 0 0 85px;
+            box-shadow: 20px gainsboro;
+        }
+        @keyframes orbitanimation {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        .earth{
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            position: relative;
+        }
+        .moon1 {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            margin: -15px 0 0 85px;
+        }
+    </style>
+</head>
+<body>
+    <div class="planet">
+      <img class="earth" src="earth.jpg">
+        <div class="orbit">
+            <div class="moon"><img class="moon1" src="data:image/jpeg;base64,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"></div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grids</title>
+    <style>
+        .container{
+            background-color: orange;
+            width: 1200px;
+            height: 1000px;
+            margin: auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+        }
+        .box{
+            background-color: black;
+            
+        }
+        .box1{
+            background-color: purple;
+            grid-column: 1/4;
+        }
+        .box2{
+            background-color: green;
+            grid-row: 2/4;
+            margin-right: 20px;
+        }
+        .box3{
+            background-color: black;
+            grid-column: 3/4;
+            grid-row: 2/4;
+            margin-left: 20px;
+        }
+        .box4{
+            background-color: blue;
+            border-bottom: solid orange 2px;
+        }
+        .box5{
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box box1"></div>
+        <div class="box box2"></div>
+        <div class="box box3"></div>
+        <div class="box box4"></div>
+        <div class="box box5"></div>
+    </div>
+</body>
+</html>
